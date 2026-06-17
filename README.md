@@ -1,25 +1,31 @@
 # Netflix Data Analysis
 
-## Project Overview
-Performed exploratory data analysis (EDA) on Netflix movies and TV shows dataset to identify trends and patterns.
+## Overview
+This project performs Exploratory Data Analysis (EDA) on the Netflix Titles dataset to uncover trends and insights about Netflix content.
 
-## Tools Used
+## Technologies Used
 - Python
 - Pandas
 - NumPy
-- Plotly
+- Plotly Express
 - TextBlob
 
-## Analysis Performed
-- Data cleaning and preprocessing
-- Content ratings distribution
+## Key Analyses
+- Data cleaning and handling missing values
+- Distribution of content ratings
 - Top directors and actors
-- Country-wise analysis
-- Release year trends
+- Country-wise content distribution
+- Content growth over the years
 - Sentiment analysis of descriptions
 
-## Visualizations
-Interactive visualizations created using Plotly Express.
+## Insights
+- Movies dominate Netflix content.
+- The United States contributes the highest number of titles.
+- Content production increased significantly after 2015.
+- Positive sentiment descriptions are more common.
 
 ## Dataset
 Netflix Titles Dataset
+
+## Author
+Priya Kumari
